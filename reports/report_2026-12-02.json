@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-02",
+  "total": 26,
+  "order": [
+    "안전행정위원회",
+    "교육행정위원회",
+    "경제노동위원회",
+    "의회운영위원회",
+    "문화체육관광위원회",
+    "기획재정위원회",
+    "보건복지위원회",
+    "교육기획위원회",
+    "미래과학협력위원회",
+    "여성가족평생교육위원회"
+  ],
+  "groups": {
+    "안전행정위원회": [
+      {
+        "committee": "안전행정위원회",
+        "name": "정종혁",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "정종혁 의원, 옛 청솔중 부지 활용 원점 재논의 촉구... “주민 의견이 출발점 돼야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301137/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도의회 안전행정위원회 ‘2026년 경기도 주민자치 소통·성과공유회...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500306?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-11-30T08:11:00.000Z"
+        }
+      },
+      {
+        "committee": "안전행정위원회",
+        "name": "양경석",
+        "role": "위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "양경석 위원장, 평택소방서 ‘현장에서 답을 찾다’ 특별강연",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301130/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김명숙 경기도의원, 아주대 평택병원 건립비 분담·사업구조 해법 모색",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889189",
+          "outlet": "hansbiz.co.kr",
+          "pub": "2026-12-01T07:42:00.000Z"
+        }
+      }
+    ],
+    "교육행정위원회": [
+      {
+        "committee": "교육행정위원회",
+        "name": "정석원",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "정석원 의원, “양주교육지원청 분리·신설 및 양주경기예술창작소” 추진 현안 점검",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301135/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "정석원 경기도의원, '재외한국학교 지원' 위한 기금 활용 방안 제안",
+          "url": "https://www.etnews.com/20261124000010",
+          "outlet": "etnews.com",
+          "pub": "2026-11-23T15:57:00.000Z"
+        }
+      }
+    ],
+    "경제노동위원회": [
+      {
+        "committee": "경제노동위원회",
+        "name": "최혜경",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최혜경 의원, “장애인 소비자 권익 보호 사각지대 해소해야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301134/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "\"민생 위해 원팀으로\"...경기도의회 민주당, 초선·예결위원 소통간담회...",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=567763",
+          "outlet": "joongangenews.com",
+          "pub": "2026-12-01T03:00:00.000Z"
+        }
+      },
+      {
+        "committee": "경제노동위원회",
+        "name": "최보라",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최보라 의원, “법정 의무 태양광 예산 확보하고, 폐업 농장 사육견 관리 철저히 해야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301119/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최보라 경기도의원, 남한산성 붕괴 위험…조기 착공 촉구",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612010278",
+          "outlet": "sentv.co.kr",
+          "pub": "2026-12-01T08:24:00.000Z"
+        }
+      },
+      {
+        "committee": "경제노동위원회",
+        "name": "정용한",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "정용한 의원, 장애인 고용부담금만 6년간 1,455억 원... 도교육청 안일한 대응 질타",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301116/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "정용한 경기도의원, RAS 교육 1143억 편성 실효성 의문",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612010259",
+          "outlet": "sentv.co.kr",
+          "pub": "2026-12-01T07:14:00.000Z"
+        }
+      }
+    ],
+    "의회운영위원회": [
+      {
+        "committee": "의회운영위원회",
+        "name": "이자형",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "이자형 의원, 경기교육디지털플랫폼 ‘지원이(G-ONE)’ 성과 검증 없는 고도화에 제동...“현장 안착이 우선”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301133/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이자형 부위원장, 道교육청 시설기금 '0원'·재정안정화기금 소진 우려",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660574",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-01T08:04:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "김영훈",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "김영훈 의원, 도비 보조율 조정 때 시군 사전협의·동의 촉구",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301131/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김영훈 의원, 시흥 미래교육포럼서 이주배경 학생 맞춤형 교육 지원 강...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660290",
+          "outlet": "kmaeil.com",
+          "pub": "2026-11-30T01:38:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "장윤정",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "장윤정 의원, 교육청 G-ONE이 학생의 자기주도적 성장을 돕는지 검토해야",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301129/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "장윤정 의원 \"마을공동체 지속 가능하도록 예산·제도 지원\"",
+          "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722028",
+          "outlet": "newsfreezone.co.kr",
+          "pub": "2026-11-30T06:40:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "이철형",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "이철형 의원, “안산 생활체육시설 확충·섬 지역 정주환경 개선에 적극 나서야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301128/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이철형 경기도의원, 안산 생활체육시설 확충·섬 지역 정주환경 개선 촉...",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889281",
+          "outlet": "hansbiz.co.kr",
+          "pub": "2026-12-01T13:04:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "최경순",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최경순 의원, 축산동물‘복지’국 이름은 살렸지만... 유실·유기동물 보호 관리 예산은 40억 원에서 12억 원대로 뚝",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301122/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최경순 경기도의원, 전국체전 운영비 국비 확보 대응 질타",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338280",
+          "outlet": "인천일보",
+          "pub": "2026-12-01T07:26:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "박은주",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "박은주 의원, “특수교육 정상화 무색... 특수교육·급식실 안전 예산 축소 우려”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301115/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도교육청 본예산서 필수경비 6097억 원 빠져… 도의회, 편성 우선순...",
+          "url": "https://www.asiatime.co.kr/article/20261201500147",
+          "outlet": "asiatime.co.kr",
+          "pub": "2026-12-01T02:16:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "윤충식",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "윤충식 의원, “소 잃고 외양간 고치는 예산편성 되지 말아야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301111/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "道의회 윤충식 의원 \"소 잃고 외양간 고치는 예산편성 되지 말아야\"",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660631",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:56:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "박영선",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "박영선 의원, “사무장 없는 농촌체험마을, 정상적인 운영 어려워”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301109/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "박영선 경기도의원 \"장애인·어르신을 위한 지원사업, 정책적 우선순위...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660628",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:52:00.000Z"
+        }
+      },
+      {
+        "committee": "의회운영위원회",
+        "name": "이채명",
+        "role": "위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "이채명 위원장, 디지털 교육재정 점검...보급률보다 활용과 효과 강조",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301108/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이채명 경기도의회 예결위원장, AI 운영비·스마트기기 교체 효과 검증...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660616",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:36:00.000Z"
+        }
+      }
+    ],
+    "문화체육관광위원회": [
+      {
+        "committee": "문화체육관광위원회",
+        "name": "김명숙",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "김명숙 의원, “재정운용의 명확한 기준과 원칙 확립해야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301132/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김명숙 경기도의원, 서정리역~사당역 광역버스 신규 노선 선정 환영",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2025888",
+          "outlet": "m-i.kr",
+          "pub": "2026-12-01T23:46:00.000Z"
+        }
+      },
+      {
+        "committee": "문화체육관광위원회",
+        "name": "채명신",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "채명신 의원, “공연예술 기술교육 지원체계 구축해 학교·지역 무대시설 활용도 높여야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301126/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도의회 문화체육관광위 채명신 의원 인터뷰",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042657",
+          "outlet": "기호일보",
+          "pub": "2026-11-30T10:44:00.000Z"
+        }
+      }
+    ],
+    "기획재정위원회": [
+      {
+        "committee": "기획재정위원회",
+        "name": "이성원",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "이성원 의원, 민생예산 삭감에도 전국체전 일회성자산 69억·과다한 업무추진비...재정위기 맞습니까",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301127/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이성원 경기도의원, 전국체전 자산취득비 69억 원 재검토 촉구",
+          "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108532",
+          "outlet": "discoverynews.kr",
+          "pub": "2026-12-02T04:12:00.000Z"
+        }
+      },
+      {
+        "committee": "기획재정위원회",
+        "name": "유필선",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "유필선 의원, “친환경 급식 보조율 축소로 아이들 급식 격차 생겨선 안 돼”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301123/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "여주시 복지사업 31억원 편성 난항…유필선 경기의원, 도비 지원 촉구",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=731264",
+          "outlet": "newstnt.com",
+          "pub": "2026-11-30T08:56:00.000Z"
+        }
+      }
+    ],
+    "보건복지위원회": [
+      {
+        "committee": "보건복지위원회",
+        "name": "김현덕",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "김현덕 의원, 장기요양요원 성과공유 한마당 참석... 돌봄의 가치 존중과 종사자 처우 개선에 힘쓸 것",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301125/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김현덕 경기도의원, '소비자권익 향상 위한 토론회·소비자의 날 기념식...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660385",
+          "outlet": "kmaeil.com",
+          "pub": "2026-11-30T07:32:00.000Z"
+        }
+      }
+    ],
+    "교육기획위원회": [
+      {
+        "committee": "교육기획위원회",
+        "name": "장정희",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "장정희 의원, 경기도교육청 홍보예산 실효성 점검... 교육정책 성과관리 강화 촉구",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301117/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "[지방의회 24時] 장정희 경기도의원 \"교육예산, 실적 넘어 학생·학부모...",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=568160",
+          "outlet": "joongangenews.com",
+          "pub": "2026-12-02T02:44:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "우현욱",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "우현욱 의원, 특수교육지원센터는 장애 학생 가족이 교육청을 만나는 첫 문...운영비 줄어도 도움은 줄면 안 돼",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301113/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "우현욱 경기도의원 \"특수교육지원센터 운영비 줄어도 도움은 줄면 안 돼...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660630",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:54:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "김일중",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "김일중 의원, “통일교육인가, 검증 없는 북한 교육인가”... 경기도교육청 책임 추궁",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301112/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김일중 경기도의원, 외부 학습자료 검증체계 및 교육현장 관리·감독 강...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660625",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:48:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "이은미",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "이은미 의원, 교육재정 효율적 운용·진학전문지원관 확보 촉구",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301106/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이은미 경기도의원, 디지털 예산 이월 점검·진학전문지원관 확보 촉구",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660617",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:36:00.000Z"
+        }
+      }
+    ],
+    "미래과학협력위원회": [
+      {
+        "committee": "미래과학협력위원회",
+        "name": "오민용",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "오민용 의원, “학교 급식, 수요는 못 담고 부담은 늘어... 예산 구조 손봐야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301110/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "道의회 오민용 의원 \"학교 급식, 수요는 못 담고 부담은 늘어… 예산 구...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=660626",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-02T01:50:00.000Z"
+        }
+      }
+    ],
+    "여성가족평생교육위원회": [
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "최순자",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최순자 의원, 돌봄 확대 넘어 아이 중심 교육·보육으로 전환해야",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301107/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최순자 경기도의원 \"유보통합, 이름뿐인 대전환에 그쳐선 안 돼\"",
+          "url": "https://www.ibabynews.com/news/articleView.html?idxno=157508",
+          "outlet": "ibabynews.com",
+          "pub": "2026-12-02T02:48:00.000Z"
+        }
+      }
+    ]
+  }
+}
