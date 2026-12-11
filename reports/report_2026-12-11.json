@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "total": 7,
+  "order": [
+    "도시환경위원회",
+    "경제노동위원회",
+    "보건복지위원회",
+    "여성가족평생교육위원회"
+  ],
+  "groups": {
+    "도시환경위원회": [
+      {
+        "committee": "도시환경위원회",
+        "name": "이혜원",
+        "role": "부위원장",
+        "party": "국민의힘",
+        "ggcTitle": "이혜원 의원, “상수원을 지켜 온 주민에게 합당한 지원을”... 한강수계관리기금 제도 개선 촉구 건의안 상임위 통과",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301400/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이혜원 부위원장, 화분매개곤충 보전 조례 통과",
+          "url": "http://www.breaknews.com/1258915",
+          "outlet": "브레이크뉴스",
+          "pub": "2026-12-10T23:02:00.000Z"
+        }
+      },
+      {
+        "committee": "도시환경위원회",
+        "name": "도시환경",
+        "role": "위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "이홍근 도시환경위원장, 3기 신도시 신속 추진과 자족도시 조성을 위한 제도개선 촉구... 건의안 상임위 통과",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301398/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이주현 의원, 반도체 방류수 관리기준 촉구",
+          "url": "http://www.breaknews.com/1258942",
+          "outlet": "브레이크뉴스",
+          "pub": "2026-12-10T23:50:00.000Z"
+        }
+      },
+      {
+        "committee": "도시환경위원회",
+        "name": "임유진",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "임유진 의원, 건축물 미술작품 심의위원 위촉... 도시환경과 문화예술의 조화 모색",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301392/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "임유진 도의원, 공유형 ESS 실증사업 가동 지연 지적…\"사전 검토 철저...",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1337843",
+          "outlet": "인천일보",
+          "pub": "2026-11-25T09:40:00.000Z"
+        }
+      }
+    ],
+    "경제노동위원회": [
+      {
+        "committee": "경제노동위원회",
+        "name": "최민",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "최민 의원, 내년 3월 사회연대경제기본법 시행 대비...‘경기도형 기본조례’ 정책 연구 착수",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301399/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "[조례 미리보기] \"이주민도 경기도 이웃이란 '생각의 전환'\"",
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363744801",
+          "outlet": "중부일보",
+          "pub": "2026-12-08T09:24:00.000Z"
+        }
+      }
+    ],
+    "보건복지위원회": [
+      {
+        "committee": "보건복지위원회",
+        "name": "국은주",
+        "role": "부위원장",
+        "party": "국민의힘",
+        "ggcTitle": "국은주 의원, 청각장애인 정보접근권 보장 및 공공시설 이용 편의 증진 위한 조례안 상임위 통과",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301395/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "국은주 경기도의원 “기획조정실, 경기도정 컨트롤타워로서 책임 있는 ...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/08/20261208500032?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-08T00:26:00.000Z"
+        }
+      },
+      {
+        "committee": "보건복지위원회",
+        "name": "최경순",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최경순 의원, 전국 최초 ‘공유식품 나눔 운영체계 지원 조례안’ 상임위 통과... 버려지는 식품자원에 새로운 가치 더한다",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301391/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최경순 경기도의원, 민생예산 축소 우려… “1년만 멈춰도 현장은 초토...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/08/20261208500041?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-08T00:36:00.000Z"
+        }
+      }
+    ],
+    "여성가족평생교육위원회": [
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "최순자",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최순자 의원, 교육감과 문해력 교육 논의 후 RAS 강연회 참석",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301393/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최순자 의원, 예비·영유아 부모배움 조례 통과",
+          "url": "http://www.breaknews.com/1258913",
+          "outlet": "브레이크뉴스",
+          "pub": "2026-12-10T23:02:00.000Z"
+        }
+      }
+    ]
+  }
+}
