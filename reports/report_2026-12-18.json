@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-18",
+  "total": 35,
+  "order": [
+    "교육행정위원회",
+    "미래과학협력위원회",
+    "여성가족평생교육위원회",
+    "의회운영위원회",
+    "도시환경위원회",
+    "경제노동위원회",
+    "기획재정위원회",
+    "건설교통위원회",
+    "보건복지위원회",
+    "문화체육관광위원회",
+    "안전행정위원회",
+    "교육기획위원회"
+  ],
+  "groups": {
+    "교육행정위원회": [
+      {
+        "committee": "교육행정위원회",
+        "name": "정석원",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "정석원 의원, 경기북부 도의원 협의회 참석... 지역 특수성 반영한 지방우대지수 개선 필요",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301715/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도, '군유휴지 활용 위한 5개년 지원계획' 수립 추진",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506117",
+          "outlet": "enewstoday.co.kr",
+          "pub": "2026-12-18T12:07:00.000Z"
+        }
+      },
+      {
+        "committee": "교육행정위원회",
+        "name": "정현미",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "정현미 의원, 경기북부 도의원 협의회서 지방우대지수, 현실 반영해 다시 산정해야",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301714/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "정현미 경기도의원, 남양주 와부지구 선교통 후입주 촉구",
+          "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1110017",
+          "outlet": "discoverynews.kr",
+          "pub": "2026-12-16T07:54:00.000Z"
+        }
+      },
+      {
+        "committee": "교육행정위원회",
+        "name": "최미금",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "최미금 의원, 가상 체험학습 및 스마트 체험교실 지원 조례안 본회의 통과",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301698/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최미금 경기도의원 대표발의 ‘가상 체험학습 및 스마트 체험교실 지원...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500288?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:30:00.000Z"
+        }
+      },
+      {
+        "committee": "교육행정위원회",
+        "name": "손성익",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "손성익 의원, ‘2026년 행정사무감사 우수의원’ 선정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301671/?cp=5&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "손성익 경기도의원 “행감 답변이 제도와 예산으로 바뀔 때까지 끝까지...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500191?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:06:00.000Z"
+        }
+      }
+    ],
+    "미래과학협력위원회": [
+      {
+        "committee": "미래과학협력위원회",
+        "name": "김태형",
+        "role": "위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "김태형 미래과학협력위원장, 기업의 투자유치와 성장 지원에 도의회도 함께할 것",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301713/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도의회 미래과학협력위원회, 2026년 행정사무감사 우수위원회 수상",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500300?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:51:00.000Z"
+        }
+      },
+      {
+        "committee": "미래과학협력위원회",
+        "name": "윤도희",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "윤도희 의원, ‘2026년 행정사무감사 우수의원’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301702/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "윤도희 경기도의원 ‘2026년 행정사무감사 우수의원’ 선정돼 의장 표창...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500301?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:52:00.000Z"
+        }
+      }
+    ],
+    "여성가족평생교육위원회": [
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "최순자",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최순자 의원, 경기북부 현안 해결 위해 도의회·집행부 정례 협의 필요",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301712/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최순자 경기도의원 ‘2026년 행정사무감사 우수의원’ 선정돼 의장 표창...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500200?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:15:00.000Z"
+        }
+      },
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "박옥분",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "박옥분 의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301705/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "박옥분 경기도의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500303?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:55:00.000Z"
+        }
+      },
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "이채명",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "이채명 의원, 2026년 행정사무감사 최우수위원상 수상...현장의 목소리가 받은 상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301700/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이채명 경기도의원 ‘2026년 행정사무감사 최우수위원상’ 수상… “현...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500289?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:30:00.000Z"
+        }
+      },
+      {
+        "committee": "여성가족평생교육위원회",
+        "name": "신미숙",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "신미숙 의원, 청년의 정책 참여 넓히고 위원회 책임성 높이는 조례 본회의 최종 의결",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301692/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "신미숙 경기도의원 대표발의 ‘경기도 각종 위원회 설치 및 운영 조례 ...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500277?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:14:00.000Z"
+        }
+      }
+    ],
+    "의회운영위원회": [
+      {
+        "committee": "의회운영위원회",
+        "name": "유경현",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "유경현 의원, 도정과 교육행정의 빈틈 메우는 조례 2건 본회의 의결",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301711/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "유경현 경기도의원, '행정사무감사 우수위원' 선정",
+          "url": "http://news.lghellovision.net/news/articleView.html?idxno=566648",
+          "outlet": "news.lghellovision.net",
+          "pub": "2026-12-18T06:10:00.000Z"
+        }
+      }
+    ],
+    "도시환경위원회": [
+      {
+        "committee": "도시환경위원회",
+        "name": "임유진",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "임유진 의원, 경기북부 균형발전 강조... “지역 개발에 걸맞은 기반시설 확충 필요”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301710/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "임유진 경기도의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500218?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:45:00.000Z"
+        }
+      },
+      {
+        "committee": "도시환경위원회",
+        "name": "장송회",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "장송회 의원, 지하철 9호선 연장 조기 착공 위해 경기도 북부청사 찾아... 시공사 선정 촉구",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301704/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "장송회 경기도의원, 지하철 9호선 연장 조기 착공 위해 2·5공구 신속한...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500304?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:55:00.000Z"
+        }
+      },
+      {
+        "committee": "도시환경위원회",
+        "name": "임창열",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "도시환경위원회, '2026년도 행정사무감사 우수위원회' 선정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301695/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "임창열 경기도의원 ‘2026년 행정사무감사 우수의원’ 의장 표창 수상",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500112?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T02:27:00.000Z"
+        }
+      },
+      {
+        "committee": "도시환경위원회",
+        "name": "유종상",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "유종상 의원, 광명시흥 일반 및 첨단산단 기업 이전 일정 점검...“분양순위·규모 등 조기에 확정해야”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301679/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "유종상 경기도의원 ‘기후건강 피해 직접 지원 조례안’ 상임위 통과",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/11/20261211500251?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-11T08:22:00.000Z"
+        }
+      }
+    ],
+    "경제노동위원회": [
+      {
+        "committee": "경제노동위원회",
+        "name": "최상규",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최상규 의원, ‘민생 밀착형 감사’로 경기도의회 행정사무감사 우수의원상 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301709/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도의회 최상규 의원, 행정사무감사 우수의원 선정… 고용 안정·민...",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612181648171259d94aa4ada6_12",
+          "outlet": "lawissue.co.kr",
+          "pub": "2026-12-18T08:58:00.000Z"
+        }
+      },
+      {
+        "committee": "경제노동위원회",
+        "name": "신명순",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "신명순 의원, 경제노동위원회 행정사무감사 최우수의원 선정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301701/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "신명순 경기도의원, 경제노동위원회 ‘2026년도 행정사무감사 최우수위...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500290?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:30:00.000Z"
+        }
+      },
+      {
+        "committee": "경제노동위원회",
+        "name": "장윤정",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "장윤정 의원, 현장에서 듣고 정책으로 잇다... ‘제18회 우수의정대상’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301697/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "장윤정 경기도의원 우수의정대상 수상",
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087689",
+          "outlet": "뉴스클레임",
+          "pub": "2026-12-18T11:08:00.000Z"
+        }
+      }
+    ],
+    "기획재정위원회": [
+      {
+        "committee": "기획재정위원회",
+        "name": "박정균",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "박정균 의원, 2026년 행정사무감사 우수의원 수상...제도 개선과 경기도 미래 성장동력 확보가 우선시되어야",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301708/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "경기도의회 박정균 의원, 행정사무감사 우수의원상 수상… 지방재정·수...",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612181647231414d94aa4ada6_12",
+          "outlet": "lawissue.co.kr",
+          "pub": "2026-12-18T08:56:00.000Z"
+        }
+      },
+      {
+        "committee": "기획재정위원회",
+        "name": "장한별",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "장한별 의원, 기획재정위원회 ‘2026년도 행정사무감사 우수의원’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301693/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "장한별 경기도의원, 기획재정위원회 ‘2026년도 행정사무감사 우수위원...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500279?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:14:00.000Z"
+        }
+      },
+      {
+        "committee": "기획재정위원회",
+        "name": "윤종영",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "윤종영 의원, 2년 만에 우수의정대상 재수상... 변함없는 의정역량 입증",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301680/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "윤종영 경기도의원, 북부 발전·재정 입법 활동으로 우수의정대상 재수...",
+          "url": "https://www.kmaeil.com/news/articleView.html?idxno=662810",
+          "outlet": "kmaeil.com",
+          "pub": "2026-12-18T06:38:00.000Z"
+        }
+      }
+    ],
+    "건설교통위원회": [
+      {
+        "committee": "건설교통위원회",
+        "name": "이대한",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "이대한 의원, 2026년 행정사무감사 우수의원 선정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301707/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이대한 경기도의원, 예술인 권리증진·예술활동증명 개선 토론회 개최 ...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/16/20261216500309?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-16T08:37:00.000Z"
+        }
+      }
+    ],
+    "보건복지위원회": [
+      {
+        "committee": "보건복지위원회",
+        "name": "김성기",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "김성기 의원, 경기도 통합건강증진사업지원단 면담...예방 중심 건강정책 재도약 논의",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301706/?cp=1&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김성기 경기도의원, 건강증진사업 예산·인력 안정화 논의",
+          "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1110249",
+          "outlet": "discoverynews.kr",
+          "pub": "2026-12-18T06:58:00.000Z"
+        }
+      },
+      {
+        "committee": "보건복지위원회",
+        "name": "국은주",
+        "role": "부위원장",
+        "party": "국민의힘",
+        "ggcTitle": "국은주 의원, 2026년 행정사무감사 우수의원 선정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301687/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "국은주 경기도의원 ‘2026년 행정사무감사 우수의원’ 선정…의장 표창...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500229?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:55:00.000Z"
+        }
+      },
+      {
+        "committee": "보건복지위원회",
+        "name": "방미숙",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "복지 공백 파고 든 방미숙 의원, 2026년 경기도의회 행정사무감사 우수의원 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301684/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "방미숙 경기도의원, ‘2026년 행정사무감사 우수의원’ 수상… 복지·보...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500220?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:46:00.000Z"
+        }
+      }
+    ],
+    "문화체육관광위원회": [
+      {
+        "committee": "문화체육관광위원회",
+        "name": "채명신",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "채명신 의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301696/?cp=2&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "잠든 무대 장비 깨울 기술교육…채명신 경기도의원 발의, 조례 도의회 ...",
+          "url": "https://www.etnews.com/20261218000471",
+          "outlet": "etnews.com",
+          "pub": "2026-12-18T13:00:00.000Z"
+        }
+      },
+      {
+        "committee": "문화체육관광위원회",
+        "name": "안시현",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "안시현 의원, 2026년 행정사무감사 우수의원상 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301694/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "안시현 경기도의원, ‘2026년 행정사무감사 우수의원상’ 수상… 문화예...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500281?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:23:00.000Z"
+        }
+      },
+      {
+        "committee": "문화체육관광위원회",
+        "name": "최성운",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "최성운 의원, 전국 최초 ‘생활체육 연계 관광 활성화 및 지원 조례’ 제정",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301690/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "최성운 경기도의원, 전국 최초 ‘생활체육 연계 관광 활성화 및 지원 조...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500276?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T08:14:00.000Z"
+        }
+      },
+      {
+        "committee": "문화체육관광위원회",
+        "name": "이오수",
+        "role": "부위원장",
+        "party": "국민의힘",
+        "ggcTitle": "이오수 의원, 두 상임위 활약 빛났다... 행정사무감사 우수의원상 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301678/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "이오수 경기도의원, 의회운영위원회 행정사무감사 우수의원상 수상",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500207?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:28:00.000Z"
+        }
+      }
+    ],
+    "안전행정위원회": [
+      {
+        "committee": "안전행정위원회",
+        "name": "정종혁",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "정종혁 의원, 2026년 행정사무감사 우수의원 표창 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301689/?cp=3&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "정종혁 경기도의원 ‘2026년 행정사무감사 우수의원’ 의장 표창 수상",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500231?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:55:00.000Z"
+        }
+      },
+      {
+        "committee": "안전행정위원회",
+        "name": "장민수",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "장민수 의원, ‘제18회 대한민국시도의회의장협의회 우수의정대상’ 수상",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301685/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "장민수 경기도의원, 대한민국시도의회의장협의회 ‘제18회 우수의정대상...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500221?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:46:00.000Z"
+        }
+      }
+    ],
+    "교육기획위원회": [
+      {
+        "committee": "교육기획위원회",
+        "name": "김영희",
+        "role": "부위원장",
+        "party": "더불어민주당",
+        "ggcTitle": "김영희 의원, 5분 자유발언 통해 교과서 가격협상 실효성 강화·예산 추계 개선 촉구",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301683/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김영희 경기도의원 “교과서 가격협상 실효성 강화·예산 추계 개선해야...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500219?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:46:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "김선희",
+        "role": "의원",
+        "party": "국민의힘",
+        "ggcTitle": "김선희 의원, ‘2026년 경기도의회 행정사무감사 우수의원’ 선정... 교육 현장 중심 대안 제시 호평",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301676/?cp=4&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김선희 경기도의원 ‘2026년 행정사무감사 우수의원’ 선정…교육 현장...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500202?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:15:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "한운옥",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "한운옥 의원, “폐교를 지역 돌봄·주민 공간으로”... 폐교재산 활용 조례 본회의 통과",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301674/?cp=5&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "한운옥 경기도의원 “폐교를 지역 돌봄·주민 공간으로”…폐교재산 활...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500199?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:15:00.000Z"
+        }
+      },
+      {
+        "committee": "교육기획위원회",
+        "name": "김경옥",
+        "role": "의원",
+        "party": "더불어민주당",
+        "ggcTitle": "김경옥 의원, 2026년 행정사무감사 우수의원 수상...“현장에 답이 있다”",
+        "ggcUrl": "https://www.ggc.go.kr/site/main/xb/lwmkr/lawmakerpressrelease/301673/?cp=5&listType=list&bcId=lawmakerpressrelease&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true",
+        "article": {
+          "title": "김경옥 경기도의원 ‘2026년 행정사무감사 우수의원’ 수상… “현장에...",
+          "url": "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/18/20261218500198?wlog_tag3=naver",
+          "outlet": "서울신문",
+          "pub": "2026-12-18T06:15:00.000Z"
+        }
+      }
+    ]
+  }
+}
